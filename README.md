@@ -1,12 +1,24 @@
-# 👋 Hi, I'm Samyak Katiyar  
+# ~$ > whoami
 
-I’m a **Cybersecurity Enthusiast & Ethical Hacker** driven by the belief that technology should always serve people ethically and responsibly. My journey in tech is guided by curiosity, persistence, and a strong sense of responsibility to help create a safer digital world.  
+One of those computer science graduates who loves to go in depth with tech, break it and fix it.
 
-Currently, I’m contributing as a **Cyber Expert Volunteer with Rajasthan Police**, where I apply my skills to support real-world cybercrime investigations. From OSINT and malware analysis to web application security, I enjoy tackling complex challenges that have a meaningful impact.  
+These days... spending most of my time writing technical blogs, reversing malware, and learning some advanced IT and security engineering concepts.
 
-Beyond official work, I actively participate in **CTFs and cybersecurity communities**, constantly sharpening my skills and learning from global peers. I also share knowledge through clubs and discussions, because I believe security is stronger when we grow together.  
+Some industry certifications, I had the chance to earn ( via scholarships / giveaways ofc ):
 
-When I’m not digging into packets or testing vulnerabilities, you’ll probably find me experimenting with code, working on security tools, or exploring new ways to merge creativity and technology.  
+- Certified Ethical Hacker (CEH)
+- Microsoft azure SC-900 (Security Compliance and Identity Fundamentals)
+- Certified SOC analyst (CSA)
+
+Cybersecurity always had a special place in my heart. And I like to keep reading about new / old  exploits, attack vectors and other cool stuff.
+
+Currently looking for jobs in IT, cloud or cybersecurity domains, and I'm open to relocation.
+
+If you are a recruiter, feel free to reach out via email.
+
+If you are bot promoting another "trust-me-bro" course, just email me your "~/.ssh/id_rsa" instead.
+
+Have a nice day.
 
 ---
 
@@ -16,5 +28,3 @@ When I’m not digging into packets or testing vulnerabilities, you’ll probabl
 💻 [GitHub](https://github.com/samyak8Ktr)  
 
 ---
-
-⭐ *“I don’t hack to break, I hack to build resilience. My aim is not just to find vulnerabilities, but to make technology stronger, fairer, and safer for everyone.”*  

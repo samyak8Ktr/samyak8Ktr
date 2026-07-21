@@ -22,9 +22,9 @@ Have a nice day.
 
 ---
 
-## 🌐 Connect with Me  
-📧 [samyakkatiyar2@gmail.com](mailto:samyakkatiyar2@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/samyakkatiyar)  
-💻 [GitHub](https://github.com/samyak8Ktr)  
+## CONNECT WITH ME  
+📧 [EMAIL](mailto:samyakkatiyar2@gmail.com)  
+💼 [LINKEDIN](https://www.linkedin.com/in/samyakkatiyar)  
+🖥️ [BLOG](https://samyak8ktr.github.io/)
 
 ---
